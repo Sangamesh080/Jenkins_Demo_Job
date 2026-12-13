@@ -1,4 +1,4 @@
-A=12
-B=13
+A=20
+B=30
 Sum=A+B
 print("Addition of two Numbers= ",Sum)
